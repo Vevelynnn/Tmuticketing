@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "608432677689",
+    "project_id": "tmuticketing-c21d1",
+    "storage_bucket": "tmuticketing-c21d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608432677689:android:2b9c4b7fb2fd72b0847ee8",
+        "android_client_info": {
+          "package_name": "com.example.tmu_ticketer_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKWE-u9UuzCGVqMu1v-2gOr7QU5mhXRh8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
